@@ -1,41 +1,41 @@
 {
-  "last_run_utc": "2026-12-30T03:54:04.156031+00:00",
+  "last_run_utc": "2026-12-30T15:38:23.341329+00:00",
   "apps": {
     "book-cricket": {
       "app_id": "book-cricket",
       "title": "Book Cricket Multiplayer",
       "url": "https://your-book-cricket.streamlit.app",
       "status": "ACTIVE",
-      "latency_ms": 3221,
+      "latency_ms": 3013,
       "detail": "WebSocket active",
-      "checked_at_utc": "2026-12-30T03:53:33.072758+00:00"
+      "checked_at_utc": "2026-12-30T15:37:52.662743+00:00"
     },
     "repo-to-podcast": {
       "app_id": "repo-to-podcast",
       "title": "RepoToPodcast",
       "url": "https://your-repopodcast.streamlit.app",
       "status": "ACTIVE",
-      "latency_ms": 2709,
+      "latency_ms": 2341,
       "detail": "WebSocket active",
-      "checked_at_utc": "2026-12-30T03:53:41.315460+00:00"
+      "checked_at_utc": "2026-12-30T15:38:00.702191+00:00"
     },
     "loan-vs-nifty": {
       "app_id": "loan-vs-nifty",
       "title": "Loan Prepayment vs. Nifty",
       "url": "https://your-loan-calc.streamlit.app",
       "status": "ACTIVE",
-      "latency_ms": 2485,
+      "latency_ms": 2417,
       "detail": "WebSocket active",
-      "checked_at_utc": "2026-12-30T03:53:49.051087+00:00"
+      "checked_at_utc": "2026-12-30T15:38:08.065714+00:00"
     },
     "utility-suite": {
       "app_id": "utility-suite",
       "title": "Student Basic Utility Suite",
       "url": "https://your-utility-tool.streamlit.app",
       "status": "ACTIVE",
-      "latency_ms": 2543,
+      "latency_ms": 2783,
       "detail": "WebSocket active",
-      "checked_at_utc": "2026-12-30T03:53:56.561923+00:00"
+      "checked_at_utc": "2026-12-30T15:38:15.504811+00:00"
     }
   }
 }
